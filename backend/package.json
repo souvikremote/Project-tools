@@ -1,0 +1,32 @@
+{
+  "name": "colc-backend",
+  "version": "1.0.0",
+  "description": "Backend for the Cost of Living Calculator (COLC)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "ingest:cpi": "node data/ingest_cpi.js",
+    "ingest:rent": "node data/ingest_rent.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cost-of-living",
+    "india",
+    "api"
+  ],
+  "author": "Jules",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7",
+    "csv-parse": "^5.5.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
